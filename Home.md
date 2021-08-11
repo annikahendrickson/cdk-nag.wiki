@@ -1,5 +1,12 @@
 Welcome my cdk-nag wiki! Over the course of summer 2021, I worked on the cdk_nag project to add in cdk Aspects that check for NIST 800-53 compliance. Here's how I did it and how everything works.
 
+### How to use Secure Aspects on your CDK stack
+1. Add an import for cdk Aspects or monocdk Aspects, depending on what your project uses
+- python example: `from cdk_nag import NIST80053Checks`
+2. Add the line to add the aspect to your app/stack
+- python example: `cdk.Aspects.of(app).add(NIST80053Checks())`
+3. Run the `cdk synth` command to see all of the noncompliance errors within your stack 
+
 ### How the checks/rules are decided
 The rules we implement come straight from the AWS Config NIST 800-53 conformance pack. [These](https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-nist-800-53_rev_4.html) are the rules we worked on implementing this summer.
 
