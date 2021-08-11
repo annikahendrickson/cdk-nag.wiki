@@ -1,8 +1,5 @@
 Welcome my cdk-nag wiki! Over the course of summer 2021, I worked on the cdk_nag project to add in cdk Aspects that check for NIST 800-53 compliance. Here's a brief overview on how I did it and how everything works.
 
-### How the checks/rules are decided
-The rules we implement come straight from the AWS Config NIST 800-53 conformance pack. [These](https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-nist-800-53_rev_4.html) are the rules we worked on implementing this summer.
-
 ### How to implement and contribute a new rule check
 1. Write a user story with clear acceptance criteria and add it to the project's issue board [example](https://github.com/cdklabs/cdk-nag/issues/18)
 2. Create a new file for the rule check, named with the convention nist80053\<service\>\<config rule name\>.ts (ex: nist80053IAMGroupMembership.ts). Place the file in src/NIST-800-53/rules/\<service\>, and create the relevant folder if necessary.
