@@ -1,4 +1,4 @@
-Welcome my cdk-nag wiki! Over the course of summer 2021, I worked on the cdk_nag project to add in cdk Aspects that check for NIST 800-53 compliance. Here's how I did it and how everything works.
+Welcome my cdk-nag wiki! Over the course of summer 2021, I worked on the cdk_nag project to add in cdk Aspects that check for NIST 800-53 compliance. Here's a brief overview on how I did it and how everything works.
 
 ### How to use Secure Aspects on your CDK stack
 1. Add an import for cdk Aspects or monocdk Aspects, depending on what your project uses
