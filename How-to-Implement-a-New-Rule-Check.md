@@ -1,6 +1,6 @@
 1. Write a user story with clear acceptance criteria and add it to the project's issue board [example](https://github.com/cdklabs/cdk-nag/issues/18)
 2. Create a new file for the rule check, named with the convention nist80053\<service\>\<config rule name\>.ts (ex: nist80053IAMGroupMembership.ts). Place the file in src/NIST-800-53/rules/\<service\>, and create the relevant folder if necessary.
-3. Write the code for the compliance check -- by convention the check should return false if any noncompliant criteria is met and only return true once at the end of the check.
+3. Write the code for the compliance check; by convention the check should return false if any noncompliant criteria is met and only return true once at the end of the check.
 4. Add the check to the exports in the service folder's index.ts file
 5. Go to the overarching aspect file, in this case src/NIST-800-53/nist80053.ts, and add the rule check to the service function. If there is none, create it. Use the conformance pack rule descriptions to create an appropriate error message for the rule check.
 6. Create tests for the new rule check in the correct service test file. For example, the tests for nist80053IAMGroupMembership.ts will go in test/NIST-800-53/NIST-800-53-IAM.test.ts. The test cases should cover as many use and edge cases as reasonably possible. 
