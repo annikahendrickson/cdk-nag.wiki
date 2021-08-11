@@ -1,1 +1,1 @@
-The rules implemented for the NIST80053 pack come straight from the AWS Config NIST 800-53 conformance pack. [These](https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-nist-800-53_rev_4.html) are the rules we worked on implementing this summer.
+The rules implemented for the NIST 800-53 pack come straight from the AWS Config NIST 800-53 conformance pack. [These](https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-nist-800-53_rev_4.html) are the rules we worked on implementing this summer.
